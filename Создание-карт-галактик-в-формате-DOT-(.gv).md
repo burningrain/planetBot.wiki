@@ -3,4 +3,4 @@ PlanetBot поддерживает карты галактик в формате
 Для редактирования карт можно воспользоваться набором инструментов
 [Graphviz](http://www.graphviz.org) с визуализатором [DotEditor](http://vincenthee.github.io/DotEditor/)
 
-![DotEditor](drive.google.com/drive/folders/0B7npfoQomXkcaVp3NHdhMmhRS2c)
+![DotEditor](https://docs.google.com/uc?authuser=0&id=0B7npfoQomXkcZG5iUEZOQ25fWjA&export=download)
