@@ -8,13 +8,13 @@
 2. Запускаем eclipse на той же jvm
    * Для этого необходимо добавить в файл eclipse.ini строки (выделены жирным):
 
-```
-        --launcher.XXMaxPermSize
-        256M
-        -vm
-        C:/Program Files/Java/jdk1.8.0_101/jre/bin/javaw
-        -showsplash
-```
+
+  >      --launcher.XXMaxPermSize
+  >      256M
+  >      **-vm**
+  >      **C:/Program Files/Java/jdk1.8.0_101/jre/bin/javaw**
+  >      -showsplash
+
 3. Настраиваем деббагер
    * Run -> Debug Configuration
    * В дереве слева ПКМ на "Remote java Application" -> "new ..." .Ввести имя в поле name. Далее: 
