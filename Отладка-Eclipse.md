@@ -1,11 +1,11 @@
-1. Конфигурируем запуск jar-файла
-   Run -> External Tools -> External Tools Configuration
+1. **Конфигурируем запуск jar-файла**
+   * Run -> External Tools -> External Tools Configuration
    * В дереве слева кликнуть ПКМ на "Program", нажать "new...". Ввести имя в поле name. Далее:
    * Location = указать путь к java.exe, например: C:\Program Files\Java\jdk1.8.0_101\jre\bin\java.exe
    * Working directory = C:\projects\planetBot\assembly\target
    * Arguments = -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=5005 -jar starmarines.jar
    * Нажать "Apply".
-2. Запускаем eclipse на той же jvm
+2. **Запускаем eclipse на той же jvm**
    * Для этого необходимо добавить в файл eclipse.ini строки (выделены **жирным**):
 
     <pre>
@@ -15,7 +15,7 @@
         <b>C:/Program Files/Java/jdk1.8.0_101/jre/bin/javaw</b>
         -showsplash
     </pre>
-3. Настраиваем деббагер
+3. **Настраиваем деббагер**
    * Run -> Debug Configuration
    * В дереве слева ПКМ на "Remote java Application" -> "new ..." .Ввести имя в поле name. Далее: 
    * Project = выбираем project
@@ -23,4 +23,4 @@
    * Host = localhost
    * Port = 5005
    * Нажать "Apply".
-4. Запускаем External Tools и Debug.
+4. **Запускаем External Tools и Debug.**
