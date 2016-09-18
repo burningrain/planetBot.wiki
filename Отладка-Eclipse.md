@@ -6,7 +6,7 @@
    * Arguments = -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=5005 -jar starmarines.jar
    * Нажать "Apply".
 2. Запускаем eclipse на той же jvm
-   * Для этого необходимо добавить в файл eclipse.ini строки (выделены жирным):
+   * Для этого необходимо добавить в файл eclipse.ini строки (выделены **жирным**):
 
 <pre>
        --launcher.XXMaxPermSize
