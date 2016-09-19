@@ -24,3 +24,5 @@
    * Port = 5005
    * Нажать "Apply".
 4. **Запускаем External Tools и Debug.**
+
+https://www.ibm.com/developerworks/ru/library/os-eclipse-javadebug/ - статья про jvm и дебаг
